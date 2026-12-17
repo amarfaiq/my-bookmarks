@@ -5,22 +5,72 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Bookmarks</title>
-  <link rel="stylesheet" href="styles.css">
   <meta name="description" content="A personal directory of useful websites.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
   <header>
     <h1>My Bookmarks</h1>
     <p>A directory of useful websites.</p>
   </header>
 
   <main>
-    <h2>Browse Bookmarks</h2>
-    <p>Your saved websites will appear here.</p>
+    <section class="search-area">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search bookmarks..."
+        aria-label="Search bookmarks"
+      >
+    </section>
+
+    <section class="directory">
+      <div class="category">
+        <h2>Design</h2>
+        <ul>
+          <li><a href="#">Inspiration</a></li>
+          <li><a href="#">Graphic Design</a></li>
+          <li><a href="#">Typography</a></li>
+          <li><a href="#">Logo Design</a></li>
+        </ul>
+      </div>
+
+      <div class="category">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="#">Free Resources</a></li>
+          <li><a href="#">Mockups</a></li>
+          <li><a href="#">Fonts</a></li>
+          <li><a href="#">Textures</a></li>
+        </ul>
+      </div>
+
+      <div class="category">
+        <h2>Tools</h2>
+        <ul>
+          <li><a href="#">AI Tools</a></li>
+          <li><a href="#">Productivity</a></li>
+          <li><a href="#">Utilities</a></li>
+          <li><a href="#">Web Tools</a></li>
+        </ul>
+      </div>
+
+      <div class="category">
+        <h2>Other</h2>
+        <ul>
+          <li><a href="#">Reading</a></li>
+          <li><a href="#">Learning</a></li>
+          <li><a href="#">Entertainment</a></li>
+          <li><a href="#">Miscellaneous</a></li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>My Bookmarks</p>
   </footer>
+
 </body>
 </html>
