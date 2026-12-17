@@ -1,0 +1,39 @@
+
+[
+  {
+    "ID": "BM001",
+    "Name": "Behance",
+    "URL": "https://www.behance.net/",
+    "Category": "Design",
+    "Description": "Creative portfolio and design inspiration.",
+    "Pricing": "Free",
+    "Collection": "",
+    "Saved": true,
+    "Notes": "",
+    "Status": "Active"
+  },
+  {
+    "ID": "BM002",
+    "Name": "Google Fonts",
+    "URL": "https://fonts.google.com/",
+    "Category": "Resources",
+    "Description": "Browse and use typefaces.",
+    "Pricing": "Free",
+    "Collection": "",
+    "Saved": true,
+    "Notes": "",
+    "Status": "Active"
+  },
+  {
+    "ID": "BM003",
+    "Name": "Figma",
+    "URL": "https://www.figma.com/",
+    "Category": "Tools",
+    "Description": "Collaborative design and prototyping.",
+    "Pricing": "Freemium",
+    "Collection": "",
+    "Saved": true,
+    "Notes": "",
+    "Status": "Active"
+  }
+]
